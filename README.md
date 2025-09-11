@@ -29,3 +29,69 @@ This repository contains a baseline ML solution to predict **Potability** (0/1) 
 
 ## Notes
 - This is a baseline model. You can improve with hyperparameter tuning, additional features, and model comparison in Week 2.
+
+# 🚰 Water Pollution Detection – Week 2
+
+## 📌 Project Overview
+This is Week 2 of my Water Pollution Detection project as part of the Edunet Shell internship.  
+In this milestone, I improved the Week 1 project by adding **data preprocessing, EDA, and a machine learning model** to classify water as potable or not.
+
+---
+
+## 🔧 Improvements Made in Week 2
+✅ **Data Preprocessing** – handled missing values and scaled features.  
+✅ **Exploratory Data Analysis (EDA)** – correlation heatmap, class distribution visualization.  
+✅ **Model Training** – trained a Random Forest Classifier to predict potability.  
+✅ **Evaluation** – calculated accuracy, classification report, confusion matrix.  
+✅ **Feature Importance** – visualized most important parameters affecting water quality.
+
+---
+
+
+## ▶️ How to Run in VS Code
+
+### 1️⃣ Install Python & VS Code
+- Install [Python](https://www.python.org/)
+- Install [VS Code](https://code.visualstudio.com/) and add **Python** & **Jupyter** extensions.
+
+### 2️⃣ Install Required Libraries
+Open VS Code terminal (**View → Terminal**) and run:
+```bash
+pip install notebook pandas numpy matplotlib seaborn scikit-learn
+
+
+---
+
+## 📄 **README.md for Week 3 (Final Submission)**
+
+```markdown
+# 🚰 Water Pollution Detection – Week 3 (Final Submission)
+
+## 📌 Project Overview
+This is the **final submission** of my Water Pollution Detection project for the Edunet Shell internship.  
+In Week 3, I focused on **model optimization, validation, and deployment readiness**.
+
+---
+
+## 🔧 Improvements Made in Week 3
+✅ **Hyperparameter tuning** using `GridSearchCV` to optimize Random Forest parameters.  
+✅ **Cross-validation** to validate model stability and performance.  
+✅ **Model Saving** – exported trained model and scaler as `.pkl` files.  
+✅ **Detailed Evaluation** – confusion matrix, classification report, mean CV accuracy.  
+✅ **Documentation & PPT** – added a professional README and created Final Project PPT.
+
+---
+
+
+---
+
+## ▶️ How to Run in VS Code
+
+### 1️⃣ Install Required Libraries
+```bash
+pip install notebook pandas numpy matplotlib seaborn scikit-learn joblib
+
+
+---
+
+
